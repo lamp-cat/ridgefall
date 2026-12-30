@@ -1,0 +1,4 @@
+# Keep generated bundles byte-identical to the published offline package.
+ridgefall/index.html -diff -text linguist-generated=true
+ridgefall/relay.cjs -diff -text linguist-generated=true
+*.command text eol=lf

@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+tests/out/
+*.log
+.music-source/
+# The recorded preview is distributed as a versioned GitHub Release asset.
+/docs/实机预览.mp4

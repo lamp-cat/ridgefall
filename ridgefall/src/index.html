@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#101919">
+<meta name="description" content="越岭行动 RIDGEFALL 是一款中文即时战略游戏。指挥步兵与装甲分队，争夺信标、修筑工事、保护补给线。在浏览器中直接开战。">
+<meta property="og:title" content="越岭行动 · RIDGEFALL">
+<meta property="og:description" content="穿过河谷、雪地与沙漠，指挥分队夺取战场。中文浏览器即时战略游戏。">
+<meta property="og:image" content="https://lamp-cat.github.io/ridgefall/bridge.jpg">
+<meta property="og:type" content="website">
+<title>越岭行动 · RIDGEFALL</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ffc04e' d='M16 0L31 6V21L16 32 1 21V6Z'/%3E%3Cpath fill='%23122023' d='M3 21L16 4 28 21H23L16 11 9 21ZM10 23L16 16 22 23 16 28Z'/%3E%3C/svg%3E">
+<style>/* CSS */</style>
+</head>
+<body>
+  <main id="game">
+    <section id="home"></section>
+    <section id="field" hidden>
+      <canvas id="scene" aria-hidden="true"></canvas>
+      <canvas id="tactical" aria-label="战场"></canvas>
+      <div id="hud"></div>
+    </section>
+    <aside id="loading" hidden></aside>
+    <div id="modal" hidden></div>
+    <div id="toast" role="status" aria-live="polite" hidden></div>
+    <div id="tooltip" hidden></div>
+  </main>
+  <noscript>本游戏需要启用 JavaScript，请使用支持 WebGL 2 的现代浏览器。</noscript>
+  <script>/* GAME */</script>
+  <template id="licenses">__CREDITS__</template>
+</body>
+</html>
